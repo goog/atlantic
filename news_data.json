@@ -1,5 +1,21 @@
 [
   {
+    "title": "Cooling the head may reduce inflammation and help treat depression | New Scientist",
+    "url": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/",
+    "description": "A cold cap reduced the severity of symptoms among people with moderate-to-severe depression, supporting the idea that exposure to low temperatures can boost mental health",
+    "author": "Carissa Wong",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322525445.jpg"
+  },
+  {
+    "title": "Cryptographers are preparing to reveal potential AI threat to security | New Scientist",
+    "url": "https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/",
+    "description": "AI companies are rumoured to have made discoveries that will undermine current cryptography algorithms, but New Scientist understands that the announcement, due today, concerns algorithms that aren't yet widely used",
+    "author": "Matthew Sparkes",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322528405.jpg"
+  },
+  {
     "title": "CRISPR is now being used to control genes, not just edit them | New Scientist",
     "url": "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/",
     "description": "CRISPR-based treatments that work by turning genes on or off are being tested in trials, and could be even more powerful than conventional gene editing",
@@ -30,21 +46,5 @@
     "author": "Karmela Padavic-Callaghan",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321989822.jpg"
-  },
-  {
-    "title": "Seabird ‘spies’ could help spot ships that aren't broadcasting their location | New Scientist",
-    "url": "https://www.newscientist.com/article/2600830-seabird-spies-could-help-spot-ships-that-arent-broadcasting-their-location/",
-    "description": "Researchers have found that seabirds equipped with audio recorders and GPS trackers can detect ships, offering a way to monitor fishing vessels that are operating illegally",
-    "author": "Shosha Adie",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321993671.jpg"
-  },
-  {
-    "title": "AI's stunning progress in maths shows how little we understand it | New Scientist",
-    "url": "https://www.newscientist.com/article/2600491-ais-stunning-progress-in-maths-shows-how-little-we-understand-it/",
-    "description": "The biggest problem in maths has been cracked by AI, but it remains impossible to predict how its capabilities will advance in other fields",
-    "author": "New Scientist",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321427795.jpg"
   }
 ]
