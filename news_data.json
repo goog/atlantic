@@ -1,5 +1,21 @@
 [
   {
+    "title": "November was the first ever month to breach 2°C warming benchmark | New Scientist",
+    "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/",
+    "description": "The global average surface temperature for November has smashed records thanks to the combined effects of greenhouse gases and El Niño, reaching 2°C above pre-industrial levels for the first time",
+    "author": "Madeleine CuffandShosha Adie",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322553248.jpg"
+  },
+  {
+    "title": "AI threat to cryptography revealed as massively impractical | New Scientist",
+    "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/",
+    "description": "Anthropic has developed an attack that theoretically threatens post-quantum cryptography, but would take many more times the age of the universe to execute, according to a group of cryptographers",
+    "author": "Karmela Padavic-Callaghan",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322556747.jpg"
+  },
+  {
     "title": "Cooling the head may reduce inflammation and help treat depression | New Scientist",
     "url": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/",
     "description": "A cold cap reduced the severity of symptoms among people with moderate-to-severe depression, supporting the idea that exposure to low temperatures can boost mental health",
@@ -30,21 +46,5 @@
     "author": "Carissa Wong",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322096127.jpg"
-  },
-  {
-    "title": "Particles not seen before have been observed in a quantum simulator | New Scientist",
-    "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/",
-    "description": "Physicists long held that all particles fall under categories of bosons or fermions, but a new experiment offers evidence that a third and long-debated class is possible after all",
-    "author": "Karmela Padavic-Callaghan",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322115076.jpg"
-  },
-  {
-    "title": "Ultracold atoms could help unravel a major flaw in quantum theory | New Scientist",
-    "url": "https://www.newscientist.com/article/2600718-ultracold-atoms-could-help-unravel-a-major-flaw-in-quantum-theory/",
-    "description": "Standard quantum theory struggles to predict how long a particle will take to get from one place to another, but an experiment with ultracold atoms could help rule out some interpretations",
-    "author": "Karmela Padavic-Callaghan",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321989822.jpg"
   }
 ]
