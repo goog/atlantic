@@ -1,50 +1,50 @@
 [
   {
-    "title": "Super El Niño likely to continue until May 2027 | New Scientist",
-    "url": "https://www.newscientist.com/article/2602084-super-el-nino-likely-to-continue-until-may-2027/",
-    "description": "The record-breaking El Niño is almost certain to last until at least March next year and probably longer, according to the World Meteorological Organization, bringing more extreme weather across the world",
-    "author": "Shosha Adie",
+    "title": "Oldest evidence of humans relocating animals found on remote island | New Scientist",
+    "url": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/",
+    "description": "Wallabies colonised an Indonesian island 42,000 years ago, despite being native to New Guinea and Australia. So why did ancient humans take them there?",
+    "author": "James Woodford",
     "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322796230.jpg"
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322760987.jpg"
   },
   {
-    "title": "Our discarded batteries contain billions' worth of critical materials | New Scientist",
-    "url": "https://www.newscientist.com/article/2601975-our-discarded-batteries-contain-billions-worth-of-critical-materials/",
-    "description": "The boom in battery sales has led to rapid growth in the amount of battery waste produced each year, which requires a shift to a circular economy, say researchers",
-    "author": "Shosha Adie",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322787290.jpg"
-  },
-  {
-    "title": "Wegovy will be available on the NHS for severe liver disease next year | New Scientist",
-    "url": "https://www.newscientist.com/article/2602080-wegovy-will-be-available-on-the-nhs-for-severe-liver-disease-next-year/",
-    "description": "The GLP-1 drug Wegovy (semaglutide) will be available on the UK's National Health Service in 2027 for a severe form of fatty liver disease",
-    "author": "Carissa Wong",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322792059.jpg"
-  },
-  {
-    "title": "Hotter summers may drive obesity by making it harder to exercise | New Scientist",
-    "url": "https://www.newscientist.com/article/2601866-hotter-summers-may-drive-obesity-by-making-it-harder-to-exercise/",
-    "description": "A study in the US has found that hotter summers are linked with higher rates of obesity, in part because people exercise less when it is too warm",
-    "author": "Michael Le Page",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322766986.jpg"
-  },
-  {
-    "title": "We've long sought a way to control genes. We may have finally found it | New Scientist",
-    "url": "https://www.newscientist.com/article/2601671-weve-long-sought-a-way-to-control-genes-we-may-have-finally-found-it/",
-    "description": "A new way of using CRISPR could allow us to turn genes on and off, rather than simply deleting them – with big implications for treating diseases and understanding biology",
-    "author": "New Scientist",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322532080.jpg"
-  },
-  {
-    "title": "GPU chips could be vital for quantum computing as well as AI | New Scientist",
-    "url": "https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/",
-    "description": "An experiment from Quantinuum suggests NVIDIA graphics processing units, which have been crucial for developments in AI, could have a role in making quantum computers more practical",
+    "title": "What are the different ways that AI could break encryption? | New Scientist",
+    "url": "https://www.newscientist.com/article/2602143-what-are-the-different-ways-that-ai-could-break-encryption/",
+    "description": "AI’s tremendous progress in mathematics and computer science raises the possibility that common encryption methods could be broken – here is how it could play out",
     "author": "Karmela Padavic-Callaghan",
     "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322764046.jpg"
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322913228.jpg"
+  },
+  {
+    "title": "UK security agency confirms there is a real threat to encryption | New Scientist",
+    "url": "https://www.newscientist.com/article/2602346-uk-security-agency-confirms-there-is-a-real-threat-to-encryption/",
+    "description": "Following warnings from the US National Security Agency, the UK National Cyber Security Centre has confirmed that there is a genuine new threat to encryption, but details must remain classified",
+    "author": "Matthew Sparkes",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322925773.jpg"
+  },
+  {
+    "title": "Is encryption in danger, and do we need to move fast to fix it? | New Scientist",
+    "url": "https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/",
+    "description": "The US National Security Agency has warned that companies must \"immediately accelerate the transition\" to post-quantum cryptography due to a new threat discovered from AI, but hasn't updated its official deadline for doing so",
+    "author": "Matthew Sparkes",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322908170.jpg"
+  },
+  {
+    "title": "What is post-quantum cryptography and why does it matter? | New Scientist",
+    "url": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/",
+    "description": "Announcements from the US National Security Agency and tech companies have raised new fears that encryption is being threatened by an AI discovery, but the details are limited. Here is what you need to know",
+    "author": "Chris Stokel-Walker",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322903218.jpg"
+  },
+  {
+    "title": "Humans ventured further than ever from Earth in 2026 | New Scientist",
+    "url": "https://www.newscientist.com/article/2598126-humans-ventured-further-than-ever-from-earth-in-2026/",
+    "description": "NASA’s Artemis programme spent the year putting its various spacecraft through their paces in preparation to put astronauts on the surface of the moon for the first time in decades",
+    "author": "Leah Crane",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_292307245.jpg"
   }
 ]
