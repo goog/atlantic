@@ -1,50 +1,50 @@
 [
   {
+    "title": "Your gut microbiome may be unique enough to single you out in a crowd | New Scientist",
+    "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/",
+    "description": "Separate stool samples, which reveal our gut microbial signature, were almost always matched to the same individual in a study of nearly 500 people",
+    "author": "Helen Thomson",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322941689.jpg"
+  },
+  {
+    "title": "OpenAI solved a huge problem in computer science and didn’t even notice | New Scientist",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "description": "An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved",
+    "author": "Matthew Sparkes",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg"
+  },
+  {
+    "title": "Hydrogen planes could avoid contrails as well as CO2 emissions | New Scientist",
+    "url": "https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/",
+    "description": "Contrails from jet engines play a part in heating the planet, but models suggest hydrogen-powered planes would reduce this warming impact by two-thirds",
+    "author": "Syris Valentine",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322781210.jpg"
+  },
+  {
+    "title": "Non-drug approaches to preventing dementia now demonstrably effective | New Scientist",
+    "url": "https://www.newscientist.com/article/2596579-non-drug-approaches-to-preventing-dementia-now-demonstrably-effective/",
+    "description": "We are still struggling to treat dementia with drugs, but this year brought promising news about strategies for delaying the onset and development of the condition",
+    "author": "Alexandra Thompson",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318625091_fa9065.jpg"
+  },
+  {
+    "title": "Brain benefits of exercise could be transferred in a blood sample | New Scientist",
+    "url": "https://www.newscientist.com/article/2602321-brain-benefits-of-exercise-could-be-transferred-in-a-blood-sample/",
+    "description": "Some of the cognitive benefits of exercising were transferred between mice via their blood, suggesting that the same approach could help people who are unable to be active",
+    "author": "Anna Napolitano",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322208689.jpg"
+  },
+  {
     "title": "Oldest evidence of humans relocating animals found on remote island | New Scientist",
     "url": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/",
     "description": "Wallabies colonised an Indonesian island 42,000 years ago, despite being native to New Guinea and Australia. So why did ancient humans take them there?",
     "author": "James Woodford",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322760987.jpg"
-  },
-  {
-    "title": "What are the different ways that AI could break encryption? | New Scientist",
-    "url": "https://www.newscientist.com/article/2602143-what-are-the-different-ways-that-ai-could-break-encryption/",
-    "description": "AI’s tremendous progress in mathematics and computer science raises the possibility that common encryption methods could be broken – here is how it could play out",
-    "author": "Karmela Padavic-Callaghan",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322913228.jpg"
-  },
-  {
-    "title": "UK security agency confirms there is a real threat to encryption | New Scientist",
-    "url": "https://www.newscientist.com/article/2602346-uk-security-agency-confirms-there-is-a-real-threat-to-encryption/",
-    "description": "Following warnings from the US National Security Agency, the UK National Cyber Security Centre has confirmed that there is a genuine new threat to encryption, but details must remain classified",
-    "author": "Matthew Sparkes",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322925773.jpg"
-  },
-  {
-    "title": "Is encryption in danger, and do we need to move fast to fix it? | New Scientist",
-    "url": "https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/",
-    "description": "The US National Security Agency has warned that companies must \"immediately accelerate the transition\" to post-quantum cryptography due to a new threat discovered from AI, but hasn't updated its official deadline for doing so",
-    "author": "Matthew Sparkes",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322908170.jpg"
-  },
-  {
-    "title": "What is post-quantum cryptography and why does it matter? | New Scientist",
-    "url": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/",
-    "description": "Announcements from the US National Security Agency and tech companies have raised new fears that encryption is being threatened by an AI discovery, but the details are limited. Here is what you need to know",
-    "author": "Chris Stokel-Walker",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322903218.jpg"
-  },
-  {
-    "title": "Humans ventured further than ever from Earth in 2026 | New Scientist",
-    "url": "https://www.newscientist.com/article/2598126-humans-ventured-further-than-ever-from-earth-in-2026/",
-    "description": "NASA’s Artemis programme spent the year putting its various spacecraft through their paces in preparation to put astronauts on the surface of the moon for the first time in decades",
-    "author": "Leah Crane",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_292307245.jpg"
   }
 ]
