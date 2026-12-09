@@ -1,5 +1,13 @@
 [
   {
+    "title": "There is growing evidence that the AMOC is already weakening | New Scientist",
+    "url": "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/",
+    "description": "Global warming will decelerate ocean circulation at some point, and mounting evidence demonstrates the slow-down of the AMOC has already begun",
+    "author": "Alec Luhn",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_318765524.jpg"
+  },
+  {
     "title": "Covid variants like perijove emerge in people with persistent infections | New Scientist",
     "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/",
     "description": "New covid-19 variants like PJ.2.1, also known as perijove, emerge in “super-evolvers” – immunocompromised people with persistent infections",
@@ -38,13 +46,5 @@
     "author": "Matthew Sparkes",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318743128.jpg"
-  },
-  {
-    "title": "UK social media ban may force tech companies to drop infinite scrolling | New Scientist",
-    "url": "https://www.newscientist.com/article/2603084-uk-social-media-ban-may-force-tech-companies-to-drop-infinite-scrolling/",
-    "description": "The UK will ban children from using any social media platform that uses likes, infinite feeds or recommendation algorithms from 26 May 2027. But platforms that drop these sorts of features could escape the ban",
-    "author": "Matthew Sparkes",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323507880.jpg"
   }
 ]
