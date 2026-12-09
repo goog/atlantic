@@ -1,50 +1,50 @@
 [
   {
-    "title": "There is growing evidence that the AMOC is already weakening | New Scientist",
-    "url": "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/",
-    "description": "Global warming will decelerate ocean circulation at some point, and mounting evidence demonstrates the slow-down of the AMOC has already begun",
-    "author": "Alec Luhn",
+    "title": "AI companies aren't to blame for the issues with encryption | New Scientist",
+    "url": "https://www.newscientist.com/article/2603105-ai-companies-arent-to-blame-for-the-issues-with-encryption/",
+    "description": "With the discovery that there are flaws in techniques used to protect the internet, it's too easy to point the finger at the tech companies who found them",
+    "author": "New Scientist",
     "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_318765524.jpg"
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323412808.jpg"
   },
   {
-    "title": "Covid variants like perijove emerge in people with persistent infections | New Scientist",
-    "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/",
-    "description": "New covid-19 variants like PJ.2.1, also known as perijove, emerge in “super-evolvers” – immunocompromised people with persistent infections",
+    "title": "Fruit fly maggots may be a vital part of wine-making | New Scientist",
+    "url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/",
+    "description": "The maggots of fruit flies boost wine production by improving the levels of yeast that produce alcohol as they feed on sugars in grape juice",
+    "author": "Christa Lesté-Lasserre",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323624979.jpg"
+  },
+  {
+    "title": "Dark matter could be heating up stars at the centre of our galaxy | New Scientist",
+    "url": "https://www.newscientist.com/article/2603392-dark-matter-could-be-heating-up-stars-at-the-centre-of-our-galaxy/",
+    "description": "The stars that orbit close to our galaxy’s supermassive black hole lead perilous lives – and now they can add heating or cooling by dark matter to their list of dangers",
+    "author": "Leah Crane",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323610803.jpg"
+  },
+  {
+    "title": "Early humans may have feasted on elephants 2.6 million years ago | New Scientist",
+    "url": "https://www.newscientist.com/article/2603075-ancient-hominins-may-have-been-feasting-on-elephants-2-6-million-years-ago/",
+    "description": "Cut marks on an elephant skeleton and stone tools found nearby suggest early hominins butchered the carcass, a task that required complex planning and cooperation",
+    "author": "James Woodford",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323527983.jpg"
+  },
+  {
+    "title": "Birds that sing before dawn tend to be more promiscuous | New Scientist",
+    "url": "https://www.newscientist.com/article/2603502-birds-that-sing-before-dawn-tend-to-be-more-promiscuous/",
+    "description": "Some songbirds begin their chorus an hour before it gets light, while others sing later – and early risers are more likely to be unfaithful to their partners",
+    "author": "Nic Fleming",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323617341.jpg"
+  },
+  {
+    "title": "We are closer than ever to building synthetic life | New Scientist",
+    "url": "https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life/",
+    "description": "SpudCell, a not-quite-living cell assembled from the ground up, is a step towards synthetic life that could one day be capable of churning out all kinds of useful products",
     "author": "Michael Le Page",
     "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323523928.jpg"
-  },
-  {
-    "title": "Artificial hibernation could 'reboot' the brain to prevent epilepsy | New Scientist",
-    "url": "https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/",
-    "description": "Brain damage can cause epilepsy to emerge in adulthood, but a study in mice suggests that inducing hibernation can prevent the condition, raising hopes that this approach may one day work in people",
-    "author": "Jo Marchant",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323524628_c4fb4a.jpg"
-  },
-  {
-    "title": "Mathematician reports eight 'career-defining' AI-assisted solutions | New Scientist",
-    "url": "https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions/",
-    "description": "Anthropic employee Levent Alpöge has posted unverified solutions to eight long-standing puzzles in number theory, adding to the avalanche of mathematical AI breakthroughs",
-    "author": "Matthew Sparkes",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323531327.jpg"
-  },
-  {
-    "title": "Swarm of injectable pacemakers could regulate heartbeats with fewer risks | New Scientist",
-    "url": "https://www.newscientist.com/article/2603152-swarm-of-injectable-pacemakers-could-regulate-heartbeats-with-fewer-risks/",
-    "description": "Pacemakers are generally safe, but can cause clots and infections. A study in a rat's heart suggests that injecting thousands of particles that regulate how it beats is an even less risky approach",
-    "author": "Bas den Hond",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323511382.jpg"
-  },
-  {
-    "title": "AI doomerism has gone mainstream but often overlooks the real risks | New Scientist",
-    "url": "https://www.newscientist.com/article/2595449-ai-doomerism-has-gone-mainstream-but-often-overlooks-the-real-risks/",
-    "description": "Industry insiders warned that AI could escape our control within the year and kill us all, but the true threat is likely to be less dramatic and more insidious, say experts",
-    "author": "Matthew Sparkes",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318743128.jpg"
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_303850063.jpg"
   }
 ]
