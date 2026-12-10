@@ -1,5 +1,13 @@
 [
   {
+    "title": "How tracking tags are helping uncover threats to endangered hammerhead sharks | New Scientist",
+    "url": "https://www.newscientist.com/article/2600676-tracking-sharks-in-the-galapagos-helps-uncover-threats-to-endangered-species/",
+    "description": "The population of scalloped hammerheads has plummeted in recent decades, and a study shows that even when the sharks are swimming in protected waters, they are still being caught by commercial fishers",
+    "author": "Helen Scales",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323624628.jpg"
+  },
+  {
     "title": "AI companies aren't to blame for the issues with encryption | New Scientist",
     "url": "https://www.newscientist.com/article/2603105-ai-companies-arent-to-blame-for-the-issues-with-encryption/",
     "description": "With the discovery that there are flaws in techniques used to protect the internet, it's too easy to point the finger at the tech companies who found them",
@@ -38,13 +46,5 @@
     "author": "Nic Fleming",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323617341.jpg"
-  },
-  {
-    "title": "We are closer than ever to building synthetic life | New Scientist",
-    "url": "https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life/",
-    "description": "SpudCell, a not-quite-living cell assembled from the ground up, is a step towards synthetic life that could one day be capable of churning out all kinds of useful products",
-    "author": "Michael Le Page",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_303850063.jpg"
   }
 ]
