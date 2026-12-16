@@ -1,5 +1,29 @@
 [
   {
+    "title": "The most amazing fossil discoveries of 2026 | New Scientist",
+    "url": "https://www.newscientist.com/article/2596257-the-most-amazing-fossil-discoveries-of-2026/",
+    "description": "Palaeontologists gleaned stunning insights this year about ancient life forms such as T. rex, giant octopuses, four-eyed fish and some of the earliest complex animals ever found",
+    "author": "James Woodford",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318400913.jpg"
+  },
+  {
+    "title": "Heat therapy has become the hot new thing for a healthy life | New Scientist",
+    "url": "https://www.newscientist.com/article/2596415-heat-therapy-has-become-the-hot-new-thing-for-a-healthy-life/",
+    "description": "Good things happen to our bodies when we get hot, which can lower the risk of heart attacks and Alzheimer’s disease – and might even help us prepare for dangerous heatwaves",
+    "author": "Alice Klein",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318482262_81efd2.jpg"
+  },
+  {
+    "title": "AI has completely turned mathematics on its head | New Scientist",
+    "url": "https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/",
+    "description": "Mathematical problems of increasing difficulty fell to AI during 2026, with the pace picking up until the field was overwhelmed – and even more upheaval may be on the way",
+    "author": "Matthew Sparkes",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317700114.jpg"
+  },
+  {
     "title": "Naked mole rats can breathe through their skin | New Scientist",
     "url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/",
     "description": "Most mammals barely move any oxygen or carbon dioxide through their skin. But naked mole rats go against the grain, sometimes achieving a fifth of their breathing through their wrinkly skin",
@@ -22,29 +46,5 @@
     "author": "Syris Valentine",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324215496.jpg"
-  },
-  {
-    "title": "Invisibility fields could make objects disappear without a cloak | New Scientist",
-    "url": "https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/",
-    "description": "Carefully engineered electromagnetic fields can manipulate light in such a way as to make objects completely vanish",
-    "author": "Karmela Padavic-Callaghan",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323528119.jpg"
-  },
-  {
-    "title": "Intense heat and rolling catastrophes became increasingly normal in 2026 | New Scientist",
-    "url": "https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/",
-    "description": "Earth's superheated climate was made even more extreme by the arrival of a monster El Niño this year, resulting in record temperatures, thousands of deaths and rising seas",
-    "author": "Madeleine Cuff",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323875711.jpg"
-  },
-  {
-    "title": "Quantum computers are now closer than ever to being useful – and dangerous | New Scientist",
-    "url": "https://www.newscientist.com/article/2595626-quantum-computers-are-now-closer-than-ever-to-being-useful-and-dangerous/",
-    "description": "Driven by advances in error-correction methods and hardware improvements, 2026 has been an astonishing year for quantum computers",
-    "author": "Karmela Padavic-Callaghan",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318285559.jpg"
   }
 ]
