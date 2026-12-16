@@ -1,50 +1,50 @@
 [
   {
-    "title": "Ancient predator with tiny arms tears up the rules of dinosaur evolution | New Scientist",
-    "url": "https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/",
-    "description": "A new species of dinosaur named Vividavenatrix pandonyx, found in Mongolia, challenges established views about how limb length evolved in dinosaurs closely related to birds",
+    "title": "Naked mole rats can breathe through their skin | New Scientist",
+    "url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/",
+    "description": "Most mammals barely move any oxygen or carbon dioxide through their skin. But naked mole rats go against the grain, sometimes achieving a fifth of their breathing through their wrinkly skin",
+    "author": "Jake Buehler",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324208296.jpg"
+  },
+  {
+    "title": "World’s oldest saltwater crocodile fossil found in Taiwan | New Scientist",
+    "url": "https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/",
+    "description": "A fragment of jawbone matching modern saltwater crocodiles pushes back the known history of the species to more than 400,000 years ago and extends its range to the north",
     "author": "James Woodford",
     "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323736634.jpg"
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324213717.jpg"
   },
   {
-    "title": "Will new incentives finally force oil and gas producers to plug methane leaks? | New Scientist",
-    "url": "https://www.newscientist.com/article/2604536-will-new-incentives-finally-force-oil-and-gas-producers-to-plug-methane-leaks/",
-    "description": "Methane is responsible for about a third of global warming, but proposals backed by King Charles aim to put a premium on fossil fuels produced without leaking the powerful greenhouse gas",
-    "author": "Alec Luhn",
+    "title": "Cleaning up ships' pollution caused even more warming than we thought | New Scientist",
+    "url": "https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/",
+    "description": "Climate models may have severely underestimated how much warming was unmasked when shipping fleets cut their sulphur emissions by 80 per cent",
+    "author": "Syris Valentine",
     "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324240796.jpg"
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324215496.jpg"
   },
   {
-    "title": "Iron deficiency affects nearly half of women of reproductive age in the US | New Scientist",
-    "url": "https://www.newscientist.com/article/2604460-iron-deficiency-affects-nearly-half-of-women-of-reproductive-age-in-the-us/",
-    "description": "Updated guidelines have changed the threshold for diagnosing iron deficiency, which means almost half of girls and women aged 12 to 49 in the US now qualify",
-    "author": "Jo Marchant",
+    "title": "Invisibility fields could make objects disappear without a cloak | New Scientist",
+    "url": "https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/",
+    "description": "Carefully engineered electromagnetic fields can manipulate light in such a way as to make objects completely vanish",
+    "author": "Karmela Padavic-Callaghan",
     "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324216941_82bbd1.jpg"
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323528119.jpg"
   },
   {
-    "title": "OpenAI reveals mathematical proof that was thought to be decades away | New Scientist",
-    "url": "https://www.newscientist.com/article/2604305-openai-reveals-mathematical-proof-that-was-thought-to-be-decades-away/",
-    "description": "A few days after Anthropic claimed to have solved eight number theory puzzles, OpenAI has leapfrogged its rival by publishing detailed solutions to 12 problems including a proof of Schanuel's conjecture",
-    "author": "Matthew Sparkes",
+    "title": "Intense heat and rolling catastrophes became increasingly normal in 2026 | New Scientist",
+    "url": "https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/",
+    "description": "Earth's superheated climate was made even more extreme by the arrival of a monster El Niño this year, resulting in record temperatures, thousands of deaths and rising seas",
+    "author": "Madeleine Cuff",
     "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324232990.jpg"
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323875711.jpg"
   },
   {
-    "title": "Australia’s week of cyber chaos is a taste of things to come | New Scientist",
-    "url": "https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/",
-    "description": "A wave of crippling cyberattacks targeting Australia’s largest food retailer, a major bank, government agencies and the national postal service illustrates how many organisations are vulnerable to criminals aided by AI",
-    "author": "James Woodford",
+    "title": "Quantum computers are now closer than ever to being useful – and dangerous | New Scientist",
+    "url": "https://www.newscientist.com/article/2595626-quantum-computers-are-now-closer-than-ever-to-being-useful-and-dangerous/",
+    "description": "Driven by advances in error-correction methods and hardware improvements, 2026 has been an astonishing year for quantum computers",
+    "author": "Karmela Padavic-Callaghan",
     "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324208772.jpg"
-  },
-  {
-    "title": "The brain's cleaning system is being boosted in innovative – and risky – ways | New Scientist",
-    "url": "https://www.newscientist.com/article/2597660-the-brains-cleaning-system-is-being-boosted-in-innovative-and-risky-ways/",
-    "description": "We knew that the brain's waste-disposal network, the glymphatic system, helps keep it healthy, but potential ways of boosting this action really came to light in 2026",
-    "author": "Carissa Wong",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_319162416.jpg"
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318285559.jpg"
   }
 ]
