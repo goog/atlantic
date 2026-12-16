@@ -1,5 +1,29 @@
 [
   {
+    "title": "Neanderthals removed the flesh of their dead – but probably not for food | New Scientist",
+    "url": "https://www.newscientist.com/article/2604898-neanderthals-removed-the-flesh-of-their-dead-but-probably-not-for-food/",
+    "description": "Cut marks on ancient Neanderthal bones have been interpreted as evidence of cannibalism, but an analysis of a vast collection of bones found in France suggests that the processing of human remains wasn't driven by nutritional need",
+    "author": "James Woodford",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324403294.jpg"
+  },
+  {
+    "title": "Will these two arbitrary thresholds really determine the fate of humanity? | New Scientist",
+    "url": "https://www.newscientist.com/article/2604718-will-these-two-arbitrary-thresholds-really-determine-the-fate-of-humanity/",
+    "description": "As we leave 2026 behind us, we are marching towards two tipping points – the advent of superintelligent AI and surpassing 1.5°C of global warming. But these hard lines are fuzzier than they appear",
+    "author": "New Scientist",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323618465.jpg"
+  },
+  {
+    "title": "Superconductor discovered that works at highest temperature yet | New Scientist",
+    "url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/",
+    "description": "A compound made from hydrogen, lanthanum and scandium conducts electricity perfectly at temperatures close to the freezing temperature of water",
+    "author": "Karmela Padavic-Callaghan",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324407163.jpg"
+  },
+  {
     "title": "The most amazing fossil discoveries of 2026 | New Scientist",
     "url": "https://www.newscientist.com/article/2596257-the-most-amazing-fossil-discoveries-of-2026/",
     "description": "Palaeontologists gleaned stunning insights this year about ancient life forms such as T. rex, giant octopuses, four-eyed fish and some of the earliest complex animals ever found",
@@ -22,29 +46,5 @@
     "author": "Matthew Sparkes",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317700114.jpg"
-  },
-  {
-    "title": "Naked mole rats can breathe through their skin | New Scientist",
-    "url": "https://www.newscientist.com/article/2604552-naked-mole-rats-can-breathe-through-their-skin/",
-    "description": "Most mammals barely move any oxygen or carbon dioxide through their skin. But naked mole rats go against the grain, sometimes achieving a fifth of their breathing through their wrinkly skin",
-    "author": "Jake Buehler",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324208296.jpg"
-  },
-  {
-    "title": "World’s oldest saltwater crocodile fossil found in Taiwan | New Scientist",
-    "url": "https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/",
-    "description": "A fragment of jawbone matching modern saltwater crocodiles pushes back the known history of the species to more than 400,000 years ago and extends its range to the north",
-    "author": "James Woodford",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324213717.jpg"
-  },
-  {
-    "title": "Cleaning up ships' pollution caused even more warming than we thought | New Scientist",
-    "url": "https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/",
-    "description": "Climate models may have severely underestimated how much warming was unmasked when shipping fleets cut their sulphur emissions by 80 per cent",
-    "author": "Syris Valentine",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324215496.jpg"
   }
 ]
