@@ -1,5 +1,13 @@
 [
   {
+    "title": "Tamiflu may worsen survival among people who are critically ill with flu | New Scientist",
+    "url": "https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/",
+    "description": "The drug oseltamivir, better known as Tamiflu, has been tested on people who are critically ill with flu for the first time, and the results suggest it may worsen survival",
+    "author": "Jo Marchant",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324310808.jpg"
+  },
+  {
     "title": "Neanderthals removed the flesh of their dead – but probably not for food | New Scientist",
     "url": "https://www.newscientist.com/article/2604898-neanderthals-removed-the-flesh-of-their-dead-but-probably-not-for-food/",
     "description": "Cut marks on ancient Neanderthal bones have been interpreted as evidence of cannibalism, but an analysis of a vast collection of bones found in France suggests that the processing of human remains wasn't driven by nutritional need",
@@ -38,13 +46,5 @@
     "author": "Alice Klein",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318482262_81efd2.jpg"
-  },
-  {
-    "title": "AI has completely turned mathematics on its head | New Scientist",
-    "url": "https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/",
-    "description": "Mathematical problems of increasing difficulty fell to AI during 2026, with the pace picking up until the field was overwhelmed – and even more upheaval may be on the way",
-    "author": "Matthew Sparkes",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317700114.jpg"
   }
 ]
