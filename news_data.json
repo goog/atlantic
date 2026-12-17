@@ -1,5 +1,21 @@
 [
   {
+    "title": "Japan’s moon lander has found a rock from the lunar mantle for the first time | New Scientist",
+    "url": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/",
+    "description": "Rocks that originated deep within the moon have eluded us for decades, but Japan’s SLIM has finally found one – and along with it, hints at the moon’s past",
+    "author": "Leah Crane",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324510157.jpg"
+  },
+  {
+    "title": "Early migration out of Africa may have stalled as the climate got drier | New Scientist",
+    "url": "https://www.newscientist.com/article/2605121-early-migration-out-of-africa-may-have-stalled-as-the-climate-got-drier/",
+    "description": "Stone tools found in Oman appear to be remnants of Homo sapiens groups that dispersed out of Africa around 100,000 years ago, but left no descendants",
+    "author": "James Woodford",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324505028.jpg"
+  },
+  {
     "title": "Covid restrictions caused a major flu strain to go extinct | New Scientist",
     "url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/",
     "description": "A strain of flu that previously infected millions of people a year appeared to go extinct during the covid-19 pandemic",
@@ -30,21 +46,5 @@
     "author": "Leah Crane",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317693711.jpg"
-  },
-  {
-    "title": "Tamiflu may worsen survival among people who are critically ill with flu | New Scientist",
-    "url": "https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/",
-    "description": "The drug oseltamivir, better known as Tamiflu, has been tested on people who are critically ill with flu for the first time, and the results suggest it may worsen survival",
-    "author": "Jo Marchant",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324310808.jpg"
-  },
-  {
-    "title": "Neanderthals removed the flesh of their dead – but probably not for food | New Scientist",
-    "url": "https://www.newscientist.com/article/2604898-neanderthals-removed-the-flesh-of-their-dead-but-probably-not-for-food/",
-    "description": "Cut marks on ancient Neanderthal bones have been interpreted as evidence of cannibalism, but an analysis of a vast collection of bones found in France suggests that the processing of human remains wasn't driven by nutritional need",
-    "author": "James Woodford",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324403294.jpg"
   }
 ]
