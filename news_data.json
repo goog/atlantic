@@ -1,5 +1,13 @@
 [
   {
+    "title": "The US government released hundreds of documents on UFOs this year | New Scientist",
+    "url": "https://www.newscientist.com/article/2595235-the-us-government-released-hundreds-of-documents-on-ufos-this-year/",
+    "description": "Starting in May of 2026, the US government began releasing huge batches of internal documents on possible alien sightings",
+    "author": "Leah Crane",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317693711.jpg"
+  },
+  {
     "title": "Tamiflu may worsen survival among people who are critically ill with flu | New Scientist",
     "url": "https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/",
     "description": "The drug oseltamivir, better known as Tamiflu, has been tested on people who are critically ill with flu for the first time, and the results suggest it may worsen survival",
@@ -38,13 +46,5 @@
     "author": "James Woodford",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318400913.jpg"
-  },
-  {
-    "title": "Heat therapy has become the hot new thing for a healthy life | New Scientist",
-    "url": "https://www.newscientist.com/article/2596415-heat-therapy-has-become-the-hot-new-thing-for-a-healthy-life/",
-    "description": "Good things happen to our bodies when we get hot, which can lower the risk of heart attacks and Alzheimer’s disease – and might even help us prepare for dangerous heatwaves",
-    "author": "Alice Klein",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318482262_81efd2.jpg"
   }
 ]
