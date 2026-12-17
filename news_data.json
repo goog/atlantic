@@ -1,6 +1,30 @@
 [
   {
-    "title": "The US government released hundreds of documents on UFOs this year | New Scientist",
+    "title": "Covid restrictions caused a major flu strain to go extinct | New Scientist",
+    "url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/",
+    "description": "A strain of flu that previously infected millions of people a year appeared to go extinct during the covid-19 pandemic",
+    "author": "Alice Klein",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/new-scientist-social-meta-image.png"
+  },
+  {
+    "title": "Hackers are coming for quantum computers, warns the FBI | New Scientist",
+    "url": "https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/",
+    "description": "As the quantum computing industry grows, the FBI is warning researchers in this field to be aware of the very real risk of hacking",
+    "author": "Karmela Padavic-Callaghan",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324212267.jpg"
+  },
+  {
+    "title": "Explosive volcano may have caused ancient AMOC shutdown | New Scientist",
+    "url": "https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/",
+    "description": "Modelling research backs up the idea that a volcano eruption could have caused an ice sheet to collapse, setting off a major disruption to the global climate about 12,900 years ago",
+    "author": "Taylor Mitchell Brown",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324309506.jpg"
+  },
+  {
+    "title": "What was inside the hundreds of documents the US government released on UFOs? | New Scientist",
     "url": "https://www.newscientist.com/article/2595235-the-us-government-released-hundreds-of-documents-on-ufos-this-year/",
     "description": "Starting in May of 2026, the US government began releasing huge batches of internal documents on possible alien sightings",
     "author": "Leah Crane",
@@ -22,29 +46,5 @@
     "author": "James Woodford",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324403294.jpg"
-  },
-  {
-    "title": "Will these two arbitrary thresholds really determine the fate of humanity? | New Scientist",
-    "url": "https://www.newscientist.com/article/2604718-will-these-two-arbitrary-thresholds-really-determine-the-fate-of-humanity/",
-    "description": "As we leave 2026 behind us, we are marching towards two tipping points – the advent of superintelligent AI and surpassing 1.5°C of global warming. But these hard lines are fuzzier than they appear",
-    "author": "New Scientist",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323618465.jpg"
-  },
-  {
-    "title": "Superconductor discovered that works at highest temperature yet | New Scientist",
-    "url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/",
-    "description": "A compound made from hydrogen, lanthanum and scandium conducts electricity perfectly at temperatures close to the freezing temperature of water",
-    "author": "Karmela Padavic-Callaghan",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324407163.jpg"
-  },
-  {
-    "title": "The most amazing fossil discoveries of 2026 | New Scientist",
-    "url": "https://www.newscientist.com/article/2596257-the-most-amazing-fossil-discoveries-of-2026/",
-    "description": "Palaeontologists gleaned stunning insights this year about ancient life forms such as T. rex, giant octopuses, four-eyed fish and some of the earliest complex animals ever found",
-    "author": "James Woodford",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318400913.jpg"
   }
 ]
