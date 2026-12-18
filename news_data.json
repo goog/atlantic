@@ -1,5 +1,21 @@
 [
   {
+    "title": "A new kind of force has been directly measured for the first time | New Scientist",
+    "url": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/",
+    "description": "For decades researchers suspected that charged liquids could give rise to a new type of electromagnetic force, and now they have finally detected it",
+    "author": "Karmela Padavic-Callaghan",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324401413.jpg"
+  },
+  {
+    "title": "Sniffer dogs trained to hunt down invasive species ravaging UK coasts | New Scientist",
+    "url": "https://www.newscientist.com/article/2605005-sniffer-dogs-trained-to-hunt-down-invasive-species-ravaging-uk-coasts/",
+    "description": "Ecology detection dogs may offer a faster and more accurate way to map and track invasive marine species, such as carpet sea squirts, at aquaculture and restoration sites",
+    "author": "Sophie Berdugo",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416800.jpg"
+  },
+  {
     "title": "Japan’s moon lander has found a rock from the lunar mantle for the first time | New Scientist",
     "url": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/",
     "description": "Rocks that originated deep within the moon have eluded us for decades, but Japan’s SLIM has finally found one – and along with it, hints at the moon’s past",
@@ -30,21 +46,5 @@
     "author": "Karmela Padavic-Callaghan",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324212267.jpg"
-  },
-  {
-    "title": "Explosive volcano may have caused ancient AMOC shutdown | New Scientist",
-    "url": "https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/",
-    "description": "Modelling research backs up the idea that a volcano eruption could have caused an ice sheet to collapse, setting off a major disruption to the global climate about 12,900 years ago",
-    "author": "Taylor Mitchell Brown",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324309506.jpg"
-  },
-  {
-    "title": "What was inside the hundreds of documents the US government released on UFOs? | New Scientist",
-    "url": "https://www.newscientist.com/article/2595235-the-us-government-released-hundreds-of-documents-on-ufos-this-year/",
-    "description": "Starting in May of 2026, the US government began releasing huge batches of internal documents on possible alien sightings",
-    "author": "Leah Crane",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317693711.jpg"
   }
 ]
