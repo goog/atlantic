@@ -1,5 +1,21 @@
 [
   {
+    "title": "Fungus-infused wood glows in the dark | New Scientist",
+    "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/",
+    "description": "Infecting blocks of wood with a bioluminescent fungus made them glow in the dark, which could be useful for eco-friendly lights or jewellery",
+    "author": "Madeleine Cuff",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324531457.jpg"
+  },
+  {
+    "title": "US-approved nerve stimulator may not actually help children with ADHD | New Scientist",
+    "url": "https://www.newscientist.com/article/2605444-us-approved-nerve-stimulator-may-not-actually-help-children-with-adhd/",
+    "description": "A medical device that was the first to be approved in the US for children with ADHD increasingly seems to have no benefits, but some researchers stand by its potential",
+    "author": "Caroline Williams",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324512047.jpg"
+  },
+  {
     "title": "A new kind of force has been directly measured for the first time | New Scientist",
     "url": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/",
     "description": "For decades researchers suspected that charged liquids could give rise to a new type of electromagnetic force, and now they have finally detected it",
@@ -30,21 +46,5 @@
     "author": "James Woodford",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324505028.jpg"
-  },
-  {
-    "title": "Covid restrictions caused a major flu strain to go extinct | New Scientist",
-    "url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/",
-    "description": "A strain of flu that previously infected millions of people a year appeared to go extinct during the covid-19 pandemic",
-    "author": "Alice Klein",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/new-scientist-social-meta-image.png"
-  },
-  {
-    "title": "Hackers are coming for quantum computers, warns the FBI | New Scientist",
-    "url": "https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/",
-    "description": "As the quantum computing industry grows, the FBI is warning researchers in this field to be aware of the very real risk of hacking",
-    "author": "Karmela Padavic-Callaghan",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324212267.jpg"
   }
 ]
