@@ -1,5 +1,13 @@
 [
   {
+    "title": "Mystery MERS cases in China prompt concern over how it is spreading | New Scientist",
+    "url": "https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/",
+    "description": "China has revealed that three people have been infected with the camel coronavirus MERS-CoV, with one individual dying, but the source of the virus is unknown",
+    "author": "Michael Le Page",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324885880_dab78c.jpg"
+  },
+  {
     "title": "Intense breathwork causes similar brain changes to psychedelics | New Scientist",
     "url": "https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/",
     "description": "The brain states induced by breathwork and psychedelics like DMT may have “a shared neural signature”. With psychedelic drugs increasingly showing potential for treating mental health conditions, the finding suggests that breathwork may be a more accessible alternative",
@@ -38,13 +46,5 @@
     "author": "Karmela Padavic-Callaghan",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324401413.jpg"
-  },
-  {
-    "title": "Sniffer dogs trained to hunt down invasive species ravaging UK coasts | New Scientist",
-    "url": "https://www.newscientist.com/article/2605005-sniffer-dogs-trained-to-hunt-down-invasive-species-ravaging-uk-coasts/",
-    "description": "Ecology detection dogs may offer a faster and more accurate way to map and track invasive marine species, such as carpet sea squirts, at aquaculture and restoration sites",
-    "author": "Sophie Berdugo",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416800.jpg"
   }
 ]
