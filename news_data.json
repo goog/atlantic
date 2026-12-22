@@ -1,5 +1,21 @@
 [
   {
+    "title": "Biological clocks can give very different results at different times of the day | New Scientist",
+    "url": "https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/",
+    "description": "Clocks that gauge our biological age, which can diverge from our chronological one, are increasingly popular. But the results of two tests a few hours apart can drastically differ",
+    "author": "Chris Stokel-Walker",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324591151.jpg"
+  },
+  {
+    "title": "Early South Americans camped at an oasis in the desert 12,300 years ago | New Scientist",
+    "url": "https://www.newscientist.com/article/2605938-earlier-south-americans-camped-at-an-oasis-in-the-desert-12300-years-ago/",
+    "description": "A site called Pampa Lechuza in the desert of Peru preserves evidence of people living at an oasis, trekking back and forth to the coast for food",
+    "author": "Michael Marshall",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324929501.jpg"
+  },
+  {
     "title": "Organisms found in ancient charcoal appear to be like no other kind of life | New Scientist",
     "url": "https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/",
     "description": "Within tiny fragments of the world's oldest charcoal, researchers have found evidence of mysterious life forms that were among the first colonists of the land",
@@ -30,21 +46,5 @@
     "author": "Michael Le Page",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324885880_dab78c.jpg"
-  },
-  {
-    "title": "Intense breathwork causes similar brain changes to psychedelics | New Scientist",
-    "url": "https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/",
-    "description": "The brain states induced by breathwork and psychedelics like DMT may have “a shared neural signature”. With psychedelic drugs increasingly showing potential for treating mental health conditions, the finding suggests that breathwork may be a more accessible alternative",
-    "author": "Jo Marchant",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324590185.jpg"
-  },
-  {
-    "title": "A mysterious octopus explosion is taking the UK coast by storm - will it last? | New Scientist",
-    "url": "https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up/",
-    "description": "An unprecedented bloom in octopus numbers around south-west England has brought opportunities and challenges for the fishing industry, raising questions about how to handle their impact on other species",
-    "author": "Shosha Adie",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323745077.jpg"
   }
 ]
