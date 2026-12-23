@@ -1,5 +1,29 @@
 [
   {
+    "title": "Some genes have memories – and we are learning how to manipulate them | New Scientist",
+    "url": "https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them/",
+    "description": "Certain genes can \"remember\" if they have been needed in the past and respond much more quickly if needed again, such as to protect against extreme heat",
+    "author": "Michael Le Page",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324944230.jpg"
+  },
+  {
+    "title": "A long-standing myth about giant planets may finally be proved wrong | New Scientist",
+    "url": "https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/",
+    "description": "It has long been thought that as giant planets form, they may make it difficult or impossible for smaller worlds to grow in the same planetary system – but it seems the opposite is true",
+    "author": "Leah Crane",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324927640.jpg"
+  },
+  {
+    "title": "Batteries will soon be providing much of the power you use at home | New Scientist",
+    "url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/",
+    "description": "Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade",
+    "author": "Alec Luhn",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322656838.jpg"
+  },
+  {
     "title": "The inside of the human womb may be as bright as moonlight | New Scientist",
     "url": "https://www.newscientist.com/article/2605827-the-inside-of-the-human-womb-may-be-as-bright-as-moonlight/",
     "description": "The human womb isn't a place of pitch-black darkness, new modelling suggests. Instead, the amount of light that travels through the skin to reach the fetus is equivalent to the brightness of moonlight",
@@ -22,29 +46,5 @@
     "author": "Karmela Padavic-Callaghan",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324940277.jpg"
-  },
-  {
-    "title": "Biological clocks can give very different results at different times of the day | New Scientist",
-    "url": "https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/",
-    "description": "Clocks that gauge our biological age, which can diverge from our chronological one, are increasingly popular. But the results of two tests a few hours apart can drastically differ",
-    "author": "Chris Stokel-Walker",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324591151.jpg"
-  },
-  {
-    "title": "Early South Americans camped at an oasis in the desert 12,300 years ago | New Scientist",
-    "url": "https://www.newscientist.com/article/2605938-earlier-south-americans-camped-at-an-oasis-in-the-desert-12300-years-ago/",
-    "description": "A site called Pampa Lechuza in the desert of Peru preserves evidence of people living at an oasis, trekking back and forth to the coast for food",
-    "author": "Michael Marshall",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324929501.jpg"
-  },
-  {
-    "title": "Organisms found in ancient charcoal appear to be like no other kind of life | New Scientist",
-    "url": "https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/",
-    "description": "Within tiny fragments of the world's oldest charcoal, researchers have found evidence of mysterious life forms that were among the first colonists of the land",
-    "author": "James Woodford",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324588323.jpg"
   }
 ]
