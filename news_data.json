@@ -1,5 +1,13 @@
 [
   {
+    "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding | New Scientist",
+    "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/",
+    "description": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human activity",
+    "author": "Flynn Murphy",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323731010.jpg"
+  },
+  {
     "title": "Landmark approvals of psychedelic drugs expected in 2027 | New Scientist",
     "url": "https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/",
     "description": "A whole new avenue for helping people with treatment-resistant anxiety and depression could open up in the US in the coming year",
@@ -38,13 +46,5 @@
     "author": "Michael Le Page",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324944230.jpg"
-  },
-  {
-    "title": "A long-standing myth about giant planets may finally be proved wrong | New Scientist",
-    "url": "https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/",
-    "description": "It has long been thought that as giant planets form, they may make it difficult or impossible for smaller worlds to grow in the same planetary system – but it seems the opposite is true",
-    "author": "Leah Crane",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324927640.jpg"
   }
 ]
