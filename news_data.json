@@ -1,5 +1,13 @@
 [
   {
+    "title": "The first in-body CRISPR treatment is expected to be approved soon | New Scientist",
+    "url": "https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/",
+    "description": "Gene-editing cells inside the body will allow a much wider range of conditions to be treated in a relatively simple, affordable way",
+    "author": "Michael Le Page",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324209806.jpg"
+  },
+  {
     "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding | New Scientist",
     "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/",
     "description": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human activity",
@@ -38,13 +46,5 @@
     "author": "Carissa Wong",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322771242_a14229.jpg"
-  },
-  {
-    "title": "Some genes have memories – and we are learning how to manipulate them | New Scientist",
-    "url": "https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them/",
-    "description": "Certain genes can \"remember\" if they have been needed in the past and respond much more quickly if needed again, such as to protect against extreme heat",
-    "author": "Michael Le Page",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324944230.jpg"
   }
 ]
