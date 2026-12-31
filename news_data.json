@@ -1,5 +1,13 @@
 [
   {
+    "title": "'Grand unified theory' of maths may have been partly solved by AI | New Scientist",
+    "url": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/",
+    "description": "An anonymous post on GitHub claims to prove a central pillar of the Langlands programme, a mooted bridge between disparate fields of mathematics. If verified, it would be a transformative breakthrough",
+    "author": "Matthew Sparkes",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_325447501.jpg"
+  },
+  {
     "title": "Pig-organ transplants are gaining momentum like never before | New Scientist",
     "url": "https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/",
     "description": "Three pig kidney transplant trials will start, or accelerate, in 2027, which may mean it isn't long before the procedure is routine",
@@ -38,13 +46,5 @@
     "author": "Carissa Wong",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_320197270.jpg"
-  },
-  {
-    "title": "AI vs encryption – will our data be safe in 2027? | New Scientist",
-    "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/",
-    "description": "Artificial intelligence has made massive strides in cracking the encryption that keeps the internet secure",
-    "author": "Karmela Padavic-Callaghan",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324925783.jpg"
   }
 ]
