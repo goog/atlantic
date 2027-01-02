@@ -1,5 +1,13 @@
 [
   {
+    "title": "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days | New Scientist",
+    "url": "https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days/",
+    "description": "A new type of sunscreen made from a sugar-based polymer is designed to stick to skin and avoid contaminating the environment",
+    "author": "Larissa Fedunik",
+    "category": "News",
+    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_325442451.jpg"
+  },
+  {
     "title": "Why the 2027 total solar eclipse will be especially spectacular | New Scientist",
     "url": "https://www.newscientist.com/article/2601907-why-the-2027-total-solar-eclipse-will-be-especially-spectacular/",
     "description": "Millions of people across Spain, North Africa and the Arabian peninsula will look to the sky on 2 August 2027 for what is expected to be a truly exceptional total solar eclipse",
@@ -38,13 +46,5 @@
     "author": "Michael Le Page",
     "category": "News",
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324209806.jpg"
-  },
-  {
-    "title": "The ambitious plan to catalogue all life on Earth through DNA barcoding | New Scientist",
-    "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/",
-    "description": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human activity",
-    "author": "Flynn Murphy",
-    "category": "News",
-    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323731010.jpg"
   }
 ]
